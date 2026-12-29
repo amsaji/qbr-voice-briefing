@@ -1,0 +1,30 @@
+{
+  "account_name": "Distribuidora Sol del Sur S.A. de C.V.",
+  "renewal_date": "2027-03-15",
+  "active_users": 18,
+  "purchased_users": 25,
+  "modules": [
+    "CRM",
+    "Sales",
+    "Inventory",
+    "Invoicing",
+    "Accounting",
+    "Helpdesk"
+  ],
+  "open_tickets": [
+    {
+      "priority": "high",
+      "summary": "Retraso en la sincronización de facturas electrónicas CFDI en el cierre mensual."
+    },
+    {
+      "priority": "medium",
+      "summary": "Error intermitente al exportar reportes de rotación de inventario a Excel."
+    },
+    {
+      "priority": "low",
+      "summary": "Solicitud de ajuste de permisos para que el equipo de compras vea alertas de stock mínimo."
+    }
+  ],
+  "last_call_notes": "El equipo operativo ya centralizó pedidos y entregas en Inventory, pero dirección financiera necesita cerrar los ajustes de facturación electrónica antes de renovar. Están evaluando sumar 5 licencias adicionales para la sucursal de Guadalajara si se estabiliza el reporte mensual.",
+  "language": "es"
+}
